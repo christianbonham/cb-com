@@ -1,0 +1,10 @@
+.base {
+  border: 1px solid var(--c-text-border);
+  background-color: var(--c-text-bg);
+  color: var(--c-text-body);
+}
+
+.scroll {
+  overflow-y: auto;
+  scrollbar-color: var(--c-scroll-thumb) var(--c-scroll-track);
+}

@@ -1,0 +1,172 @@
+{
+  "contact": {
+    "name": "Christian Bonham",
+    "location": "Remote · US (Washington) · Works US hours",
+    "email": "cbonham@kcstardust.com",
+    "linkedin": "linkedin.com/in/christian-bonham",
+    "site": "christianbonham.com"
+  },
+  "headline": "Design Systems · UX Engineering · AI-Native Product Development",
+  "summary": "Design-systems architect and engineering leader who created Cisco.com's layout design system and led the global team that ran it company-wide for a decade. Today I build AI-native products end to end: hosted MCP servers, agentic development workflows, and a versioned design-system kit on Next.js, TypeScript, and Supabase. I turn design intent into systems engineers can ship, authors can use, and the business can scale, and I bring 25+ years of translating between design, marketing, engineering, and executive leadership.",
+  "impact": [
+    "**Built a design system the whole company adopted.** Created Cisco.com's original layout design system and grew it to serve everything from the homepage through presales marketing and IT: 85 sites, 35 languages, and 7 character encodings.",
+    "**60% faster pages.** Led the Cisco.com performance strategy that cut load time by 60%, raised customer engagement 35%, and lowered bounce rate 20%.",
+    "**Authoring at scale.** Defined the AEM component-authoring experience behind 5,000+ content updates every month.",
+    "**Retired Internet Explorer.** Led Cisco's company-wide case for ending Internet Explorer support, which removed a major, ongoing cost from every web team.",
+    "**AI-native builder.** In 2026, designed and shipped about 2,000 commits across a hosted MCP platform, a design-system kit, and three AI products, working as the human lead of a multi-agent development team."
+  ],
+  "skills": [
+    {
+      "heading": "AI & Agentic Engineering",
+      "items": [
+        "Claude & Claude Code",
+        "Model Context Protocol (MCP) servers & OAuth resource servers",
+        "Multi-agent workflows",
+        "Skill & prompt design",
+        "Anthropic & OpenAI APIs",
+        "Voice AI (ElevenLabs, Hume)"
+      ]
+    },
+    {
+      "heading": "Design Systems & UX",
+      "items": [
+        "Design-system architecture & governance",
+        "Component libraries",
+        "Design tokens",
+        "Figma",
+        "User-centered design",
+        "Accessibility (WCAG)",
+        "Content modeling",
+        "Information architecture"
+      ]
+    },
+    {
+      "heading": "Front-End Engineering",
+      "items": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "HTML/CSS",
+        "JavaScript",
+        "three.js",
+        "Web performance",
+        "SEO",
+        "Localization"
+      ]
+    },
+    {
+      "heading": "Platforms & Tooling",
+      "items": [
+        "Supabase (Postgres, Auth, RLS)",
+        "Railway",
+        "Git/GitLab",
+        "Bun",
+        "Adobe Experience Manager (AEM)",
+        "Contentful",
+        "Adobe Creative Cloud"
+      ]
+    },
+    {
+      "heading": "Leadership & Delivery",
+      "items": [
+        "Globally distributed & offshore teams",
+        "Vendor management",
+        "Hiring & mentoring",
+        "Roadmaps & release planning",
+        "Executive communication",
+        "Agile",
+        "Kaizen / continuous improvement"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "KC Stardust, LLC",
+      "where": "Remote",
+      "title": "Founder & Principal",
+      "dates": "June 2020 – Present",
+      "tagline": "AI-native product engineering, design systems, and technology consulting.",
+      "note": "Includes a 2023–2025 career break for family caregiving.",
+      "bullets": [
+        "**MVP-MCP platform:** Architected and built a hosted MCP server (Next.js, Supabase OAuth, Railway) that gives groups of people and their AI agents an auditable, git-backed coordination layer, plus a Go desktop client. About 460 commits.",
+        "**kcdust design system:** Created a versioned design-system package (@kcstardust/kcdust) with a Next.js theme workbench, along with a clone-and-go app template (Next.js, Supabase auth, MCP). Four products use it so far, and a benchmark harness measures its byte and performance cost against alternatives and prior versions.",
+        "**Human + AI delivery method:** Designed a sprint framework for teams of people and AI agents. Work moves from ask to acknowledgement to outcome, supported by a library of about 25 reusable skills and 10 specialist agent roles (security, accessibility, code, database, and component reviewers). It is packaged as a project template.",
+        "**autoDM:** Built an AI Dungeon Master with LLM game logic (Claude, OpenAI), voice (ElevenLabs, Hume), and a three.js interface on the kcdust system.",
+        "**Market-signal MCP:** Extended an open-source TradingView MCP bridge into a hosted cloud service with scanners, scheduled jobs, and a second OAuth resource server on a shared login.",
+        "**Published Claude Code framework:** Packaged a complex, multi-document workflow into a repeatable method that others can install and use, along with an MCP server to distribute skills.",
+        "**Earlier consulting:** Instructional design and e-learning, UX design, and AEM and headless CMS development. Designed and built kcstardust.com and christianbonham.com."
+      ]
+    },
+    {
+      "company": "Barracuda Networks",
+      "where": "Remote",
+      "title": "AEM Developer",
+      "dates": "July 2022 – February 2023",
+      "bullets": [
+        "Joined an at-risk Adobe Experience Manager migration as a senior developer and helped bring it to launch.",
+        "Led the layout design system's architecture and AEM component development, including the component-authoring UI.",
+        "Handled release planning, business readiness, and user acceptance testing for the platform migration.",
+        "Partnered with marketing and UX to analyze site performance and improve it."
+      ]
+    },
+    {
+      "company": "Blue Origin",
+      "where": "Seattle, WA (Contract)",
+      "title": "Product Designer & UX Engineer",
+      "dates": "November 2019 – June 2020",
+      "bullets": [
+        "Designed and built internal SaaS tools that rocket scientists and engineers use to manage design data for every part of a spacecraft.",
+        "Ran user studies and turned the findings into task-oriented workflows, Figma wireframes and components, functional requirements, and dependency maps.",
+        "Implemented UI components, views, and workflows in React and Material UI, with a focus on performance and usability.",
+        "Took user stories from ideation through acceptance with the engineering data services team."
+      ]
+    },
+    {
+      "company": "Cisco Systems",
+      "where": "Seattle, WA",
+      "companyDates": "1997 – 2019",
+      "tagline": "22 years, from engineer to lead developer to engineering manager. Joined at the start of the dot-com era.",
+      "title": "Engineering Manager, Digital Marketing (Cisco.com)",
+      "dates": "July 2010 – November 2019",
+      "bullets": [
+        "Served as engineering leader, technical architect, and de facto product manager for the layout design system behind Cisco.com marketing on Adobe Experience Manager.",
+        "Led a 14-person globally distributed team, mostly offshore engineers through a managed-services vendor, alongside full-time staff. Interviewed, hired, onboarded, and mentored the developers.",
+        "Grew the system from marketing to company-wide adoption. It carried multiple platform migrations, brought independently built sites onto the platform, and supported one-off properties and events without forking the system.",
+        "Shipped continuous major and minor releases as web technology changed, while balancing business priorities against long-term architecture work and technical debt.",
+        "Defined the AEM content-authoring experience and governance model for 5,000+ marketing updates per month.",
+        "Developed the Cisco.com performance strategy: 60% less load time, 35% more engagement, 20% lower bounce rate.",
+        "Led the company-wide case for ending Internet Explorer support.",
+        "Communicated roadmaps, requirements, and milestones to every audience from engineers to executive leadership, and built the delivery processes that kept quality high and risk low."
+      ],
+      "earlier": [
+        {
+          "title": "Lead UI Developer, Cisco.com",
+          "dates": "1999–2010",
+          "text": "Created the original Cisco.com layout design system. I was the bridge between Digital Marketing's designs and IT's platform. It became the company standard."
+        },
+        {
+          "title": "Software Engineer, Cisco Cache Engine",
+          "dates": "1997–1999",
+          "text": "Helped take Cisco's first web-caching appliance and its first web management interface from inception to release in eight months."
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Harvard Business School Online",
+      "detail": "Certificate of Specialization in Leadership & Management",
+      "sub": "Leadership Principles · Management Fundamentals · Organizational Leadership"
+    },
+    {
+      "school": "University of California, Santa Barbara",
+      "detail": "Computer Science",
+      "sub": "Left to join Cisco in 1997"
+    }
+  ],
+  "certifications": [
+    "FAA Part 107 Remote Pilot (commercial drone)",
+    "FAA Senior Parachute Rigger"
+  ],
+  "beyond": "Guitarist and drummer. Two Great White shark expeditions, which earned me a photo credit in a children's book about sharks. Travel, nature, live music, and good food with my family."
+}

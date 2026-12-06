@@ -1,0 +1,68 @@
+.root {
+  position: relative;
+  display: block;
+}
+
+.root ul {
+  padding: 0;
+}
+.root li {
+  padding: 0;
+  margin: 1rem 0.75rem;
+}
+/* contentful wraps all li content in a p tag grrr */
+.root li p {
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+  font-size: inherit;
+}
+
+.root p {
+  margin: 1rem 0;
+  margin-bottom: inherit;
+}
+
+.large {
+  font-size: 1.0625em;
+  line-height: calc(1.5 / var(--space) * var(--vspace));
+}
+
+.white {
+  background-color: white;
+}
+
+.pS {
+  padding: 0.5rem;
+}
+.pM,
+.pD {
+  padding: 1rem;
+}
+.pL {
+  padding: 2rem;
+}
+
+.mB {
+  margin-bottom: 1rem;
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}

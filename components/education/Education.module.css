@@ -1,0 +1,80 @@
+.root {
+  padding: 0.5rem 1rem 2rem 1rem;
+  background-color: var(--c-text-bg);
+  border: var(--c-text-border);
+  border-radius: 0;
+  color: var(--c-text-body);
+}
+
+.root h4 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  margin: 1rem 0 0.25rem 0;
+}
+
+.event {
+  margin-bottom: 0.5rem;
+  display: grid;
+  align-items: baseline;
+  font-size: 0.8rem;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto;
+  grid-template-areas: "study school location";
+}
+.cert {
+  margin-bottom: 0.5rem;
+  display: grid;
+  align-items: baseline;
+  font-size: 0.8rem;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto;
+  grid-template-areas: "study school";
+}
+
+.classes {
+  margin: 0;
+  padding: 0;
+  grid-template-columns: 100%;
+  grid-template-rows: repeat(auto);
+  grid-template-areas: "class";
+}
+.class {
+  margin: 0.4em 0 0.4em 2em;
+  padding: 0;
+}
+.study {
+  font-weight: bold;
+  grid-area: study;
+}
+.school {
+  margin: 0;
+  padding: 0;
+  grid-area: school;
+  text-align: left;
+}
+.location {
+  margin: 0;
+  padding: 0;
+  grid-area: location;
+  text-align: right;
+}
+
+@media (min-width: 576px) {
+  .root {
+    border-radius: var(--border-radius-bottom);
+  }
+}
+
+@media (min-width: 1200px) {
+  .event {
+    grid-template-columns: 3fr 4fr 3fr;
+    grid-template-areas:
+      "study study school"
+      "study school location";
+    justify-content: space-between;
+  }
+  .location {
+    text-align: right;
+  }
+}

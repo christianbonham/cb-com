@@ -1,0 +1,84 @@
+.root {
+  margin: 0 0 1.2rem 0;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.header {
+  position: relative;
+  display: grid;
+  grid-template-columns: 64px auto;
+  grid-template-rows: auto;
+  grid-template-areas:
+    "logo title title"
+    "logo company company"
+    "logo location dates";
+  align-items: start;
+}
+.company {
+  grid-area: company;
+}
+.title {
+  grid-area: title;
+}
+.dates {
+  grid-area: dates;
+  justify-self: end;
+}
+.location {
+  grid-area: location;
+}
+
+.title h2 {
+  margin: 0 0 0.4rem 0;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.25rem;
+  font-weight: bold;
+}
+
+.company h3 {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.25rem;
+}
+
+.dates span {
+  align-self: end;
+  position: relative;
+}
+
+.logo {
+  position: relative;
+  grid-area: logo;
+  object-fit: contain;
+  width: 48px;
+  height: 48px;
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .root {
+    border-radius: var(--border-radius);
+  }
+  .root:first-child {
+    border-radius: var(--border-radius-bottom);
+  }
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}

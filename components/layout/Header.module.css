@@ -1,0 +1,78 @@
+.root {
+  position: relative;
+  display: grid;
+  grid-area: header;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  grid-template-areas:
+    "nav"
+    "contact";
+  align-items: stretch;
+}
+.contact {
+  grid-area: contact;
+  border-top: var(--contact-border);
+  border-right: var(--contact-border);
+  border-bottom: var(--contact-border);
+  border-radius: 0 1rem 1rem 0;
+  overflow: hidden;
+  background-color: var(--c-text-bg);
+}
+.nav {
+  display: flex;
+  grid-area: nav;
+  justify-content: flex-end;
+}
+.photo {
+  position: relative;
+  grid-area: photo;
+  display: none;
+  text-align: right;
+}
+
+@media (min-width: 508px) {
+  .root {
+    grid-template-columns: minmax(30%, auto) auto;
+    grid-template-areas:
+      "nav nav"
+      "photo contact";
+  }
+  .contact {
+    border-radius: 0 1rem 1rem 0;
+  }
+  .photo {
+    display: block;
+  }
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .root {
+    grid-template-columns: minmax(27%, 29%) auto;
+    grid-template-areas:
+      "nav nav"
+      "photo contact";
+  }
+  .contact {
+    border-radius: 0 1rem 1rem 0;
+  }
+  .photo {
+    display: block;
+  }
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}

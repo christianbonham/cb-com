@@ -1,0 +1,39 @@
+.root {
+  position: relative;
+  background-color: var(--c-text-bg);
+  border-radius: 50% 0 0 50%;
+  border-top: 1px solid var(--c-text-border);
+  border-bottom: 1px solid var(--c-text-border);
+}
+.photo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding-top: 100%;
+  object-fit: cover;
+  z-index: 1;
+  overflow: hidden;
+  border: 6px solid #e06901;
+  border-radius: 50% 50%;
+  z-index: 2;
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}

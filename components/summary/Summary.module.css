@@ -1,0 +1,71 @@
+.summary {
+  text-align: center;
+  font-weight: normal;
+  margin: 0 auto 2rem auto;
+  padding-top: 0;
+}
+h2.leadin {
+  margin: 0;
+  padding: 1rem 3rem 3rem 3rem;
+  border-bottom: 2px solid var(--color-primary);
+  color: var(--c-text-accent);
+  font-weight: 500;
+}
+
+.text {
+  background-color: var(--c-text-bg);
+  border: 1px solid var(--c-text-border);
+  border-radius: var(--border-radius-bottom);
+  color: var(--c-text-body);
+  text-align: left;
+  padding: 2rem;
+}
+.text h2 {
+  margin-top: 0;
+}
+
+.techHeader {
+  margin-top: 4rem;
+  font-size: 1.125em;
+  font-weight: 600;
+}
+
+.largeP {
+  font-size: 1.125em;
+  line-height: calc(1.5 / var(--space) * var(--vspace));
+  margin-bottom: 3rem;
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}
+.impactHeader {
+  margin: 2rem 0 0.75rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+.impact {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+.impact li {
+  margin-bottom: 0.6rem;
+}

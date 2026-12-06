@@ -1,0 +1,60 @@
+.root {
+  color: var(--c-text-body);
+  fill: var(--c-text-body);
+
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  background: none;
+  padding: 8px;
+  margin: 0;
+
+  inline-size: var(--button-size);
+  block-size: var(--button-size);
+  aspect-ratio: 1;
+  border-radius: 25%;
+
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.root svg {
+  margin: 0;
+  width: 28px;
+  height: 28px;
+}
+.root:hover svg {
+  fill: #e06901;
+  color: #e06901;
+}
+
+.info {
+  position: relative;
+  right: 0;
+}
+
+.sms {
+  margin-right: -8px;
+}
+
+.linkedin svg {
+  margin-top: 2px;
+  width: 24px;
+  height: 24px;
+}
+
+.button {
+  border: 0px;
+  background-color: transparent;
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  color: var(--c-text-body);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.button:hover img {
+  color: var(--c-text-accent);
+}

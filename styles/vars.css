@@ -1,0 +1,66 @@
+html:root {
+  --linear-gradient: linear-gradient(
+    166deg,
+    rgba(247, 154, 12, 1) 6%,
+    rgba(224, 105, 1, 1) 61%
+  );
+  --color-primary: var(--theme-color);
+  --border-radius: 1rem;
+  --border-radius-top: 1rem 1rem 0 0;
+  --border-radius-bottom: 0 0 1rem 1rem;
+  --button-size: 48px;
+  --contact-border: 1px solid var(--c-text-border);
+  --contact-margin-top: 2rem;
+  --content-margin-top: 1rem;
+  --content-padding: 2rem;
+  --header-height: 234px;
+  --page-padding: 24px;
+  --page-width: 684px;
+  --nav-height: 24px;
+  --row-gap: 24px;
+}
+html.mode-light:root {
+  --c-text-bg: #fff;
+  --c-text-body: #333;
+  --c-text-accent: #d1702a;
+  --c-text-border: #ccc;
+  --c-pg-bg-color: #d8d8d8;
+  --c-scroll-track: transparent;
+  --c-scroll-thumb: #aaa;
+  --c-scroll-border: #888;
+  --img-pg-bg: url("/images/tile-hex-light.svg");
+}
+
+html.mode-dark:root {
+  --c-text-bg: #444;
+  --c-text-body: #f3f3f3;
+  --c-text-accent: #d1702a;
+  --c-text-border: #000;
+  --c-pg-bg-color: #3a3a3a;
+  --c-scroll-track: transparent;
+  --c-scroll-thumb: #888;
+  --img-pg-bg: url("/images/tile-hex-dark.svg");
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+  .page {
+    --page-width: 1600px;
+  }
+}

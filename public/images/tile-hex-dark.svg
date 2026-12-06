@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Layer_1" width="23.5" height="13.9">
+  <defs>
+    <linearGradient id="linear-gradient" x1="17.1" x2="6.2" y1="12.4" y2="1.5" gradientUnits="userSpaceOnUse">
+      <stop offset=".2" stop-color="#000" stop-opacity=".2"/>
+      <stop offset=".8" stop-color="#333" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient xlink:href="#linear-gradient" id="linear-gradient-2" x2="6.2" y1="26.3" y2="15.4"/>
+    <linearGradient xlink:href="#linear-gradient" id="linear-gradient-3" x1="29" x2="18" y1="19.4" y2="8.5"/>
+    <linearGradient xlink:href="#linear-gradient" id="linear-gradient-4" x1="5.5" x2="-5.5" y1="19.4" y2="8.5"/>
+    <linearGradient xlink:href="#linear-gradient" id="linear-gradient-5" x1="29" x2="18" y1="5.5" y2="-5.5"/>
+    <linearGradient xlink:href="#linear-gradient" id="linear-gradient-6" x1="5.5" x2="-5.5" y1="5.5" y2="-5.5"/>
+    <linearGradient xlink:href="#linear-gradient" id="linear-gradient-7" x2="6.2" y1="-1.5" y2="-12.4"/>
+    <style> 
+      .cls-1,.cls-2,.cls-3,.cls-4,.cls-5,.cls-6,.cls-7{
+          stroke:#000;
+          stroke-linecap:round;
+          stroke-miterlimit:10;
+          stroke-width:2px
+      }
+      .cls-1{
+          fill:url(#linear-gradient-2)
+      }
+      .cls-2{
+          fill:url(#linear-gradient-7)
+      }
+      .cls-3{
+          fill:url(#linear-gradient-6)
+      }
+      .cls-4{
+          fill:url(#linear-gradient-4)
+      }
+      .cls-5{
+          fill:url(#linear-gradient-3)
+      }
+      .cls-6{
+          fill:url(#linear-gradient-5)
+      }
+      .cls-7{
+          fill:url(#linear-gradient)
+      }
+    </style>
+  </defs>
+  <path d="M15.6 0H7.7l-4 7 4 6.9h7.9l4-6.9-4-7z" class="cls-7"/>
+  <path d="M15.6 13.9H7.7l-4 7 4 6.9h7.9l4-6.9-4-7z" class="cls-1"/>
+  <path d="M27.5 7h-8l-3.9 6.9 3.9 7h8l3.9-7L27.5 7z" class="cls-5"/>
+  <path d="M4 7h-8l-3.9 6.9 3.9 7h8l3.9-7L4 7z" class="cls-4"/>
+  <path d="M27.5-7h-8l-3.9 7 3.9 7h8l3.9-7-3.9-7z" class="cls-6"/>
+  <path d="M4-7h-8l-3.9 7L-4 7h8l3.9-7L4-7z" class="cls-3"/>
+  <path d="M15.6-13.9H7.7L3.7-7l4 7h7.9l4-7-4-6.9z" class="cls-2"/>
+</svg>

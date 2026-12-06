@@ -1,0 +1,111 @@
+/* SMALL Only */
+@media screen and (max-width: 768px) {
+}
+
+.bg {
+  background-color: #f5f5f5;
+}
+
+.page {
+  margin: 0 auto;
+  padding: 0;
+  max-width: var(--page-width);
+}
+.grid {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto;
+  grid-template-areas:
+    "header"
+    "main"
+    "experience";
+  align-items: start;
+  column-gap: 24px;
+  row-gap: 0;
+}
+.gridItem {
+  padding: 0;
+  margin: 0;
+}
+
+.group {
+  padding: 0 1rem 2rem 1rem;
+}
+.main {
+  grid-area: main;
+  padding: 0 var(--page-padding);
+}
+.experience {
+  grid-area: experience;
+}
+.interests {
+  font-size: 0.8rem;
+  margin: 0.5rem 0;
+  line-height: 1.2rem;
+}
+
+/* bootstrap derived breakpoints: 
+/* https://getbootstrap.com/docs/5.3/layout/breakpoints/#media-queries
+/* X-Small 'xs' devices (portrait phones, less than 576px)
+/* No media query for `xs` since this is the default in Bootstrap */
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+  .page {
+    padding: 0 var(--page-padding);
+  }
+  .main {
+    padding: 0;
+  }
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .page {
+    max-width: 100%;
+  }
+
+  .grid {
+    margin: var(--page-padding) auto;
+    height: calc(100vh - (var(--page-padding) * 2));
+    grid-template-columns: minmax(580px, 1fr) 1fr;
+    grid-template-rows: var(--header-height) auto;
+    grid-template-areas:
+      "header experience"
+      "main experience"
+      ". experience";
+  }
+  .experience {
+    height: calc(100vh - (var(--page-padding) * 2));
+    overflow-y: auto;
+    scrollbar-color: var(--c-scroll-thumb) transparent;
+    scrollbar-gutter: auto;
+  }
+  .main {
+    height: calc(
+      100vh -
+      (
+        (var(--page-padding) * 2) +
+        var(--header-height) +
+        var(--content-margin-top)
+      )
+    );
+    margin-top: var(--content-margin-top);
+  }
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+  .page {
+    max-width: 1280px;
+  }
+}

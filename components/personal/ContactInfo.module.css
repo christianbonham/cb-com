@@ -1,0 +1,108 @@
+.links {
+  position: relative;
+  right: 0;
+  margin-top: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.info {
+  align-self: center;
+}
+.linkedin {
+  color: #e06901;
+}
+.buttons {
+  display: flex;
+  margin-right: -12px;
+  color: var(--c-text-body);
+}
+.address {
+  position: relative;
+  justify-content: flex-end;
+  color: var(--c-text-body);
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  padding: 0.5rem 1rem;
+  text-align: left;
+  z-index: 0;
+}
+.card h1 {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 1.9rem;
+  background-color: rgba(224, 105, 1, 1);
+  background: linear-gradient(
+    166deg,
+    rgba(247, 154, 12, 1) 6%,
+    rgba(224, 105, 1, 1) 61%
+  );
+  background-size: 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -moz-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -moz-text-fill-color: transparent;
+}
+.card p {
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  line-height: 1.1em;
+}
+
+.roles {
+  display: inline-block;
+  position: relative;
+  right: 0;
+  width: auto;
+  border-top: 2px solid var(--theme-color);
+  background: linear-gradient(
+    166deg,
+    rgba(247, 154, 12, 1) 6%,
+    rgba(224, 105, 1, 1) 61%
+  );
+  background-clip: text;
+  margin: 0;
+  padding: 0.5rem 0 0.5rem 0;
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.roles li {
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0.2em 0.6em;
+  font-size: 0.9em;
+  font-weight: bold;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Small 'sm' devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+}
+
+/* Medium 'md' devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+}
+
+/* Large 'lg' devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+}
+
+/* X-Large 'xl'devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) {
+}
