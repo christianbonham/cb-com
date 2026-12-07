@@ -12,7 +12,8 @@
       "!node_modules",
       "!.next",
       "!content/resume.json",
-      "!public"
+      "!public",
+      "!.mvp-mcp"
     ]
   },
   "formatter": {
